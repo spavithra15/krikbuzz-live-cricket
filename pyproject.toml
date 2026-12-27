@@ -1,0 +1,8 @@
+[project]
+name = "krikbuzz-live"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "uvicorn[standard]", "sqlalchemy", "pyjwt", "httpx", "python-dotenv", "psycopg[binary]"]
+
+[tool.vercel]
+entrypoint = "app:app"

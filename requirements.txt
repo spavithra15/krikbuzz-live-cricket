@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pyjwt
+httpx
+python-dotenv
+psycopg[binary]
+pytest
